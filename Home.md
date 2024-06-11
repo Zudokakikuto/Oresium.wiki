@@ -14,4 +14,4 @@ Welcome to the Wiki of OreCZML ! This library was designed to create an Java int
 
 
 # To begin
-Follow the instructions here : [How to get started](https://gitlab.orekit.org/Zudo/oreczml/-/wikis/How-to-get-started)
+Follow the instructions here : [How to get started](How to get Started)
