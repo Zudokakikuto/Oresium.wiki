@@ -1,6 +1,6 @@
 [The Wiki](Home)
 
-[How to get Started](https://gitlab.orekit.org/Zudo/oreczml/-/wikis/How-to-get-started)
+[How to get Started](https://github.com/Zudokakikuto/OreCZML/wiki/How-to-get-started)
 
 <details>
 <summary>[CZML Primary Object](CZMLPrimaryObjects)</summary>
