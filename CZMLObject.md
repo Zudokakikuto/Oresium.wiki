@@ -1,0 +1,1 @@
+This sections describes objects used in the writing of the CZML file but that are not primary or secondary objects.
