@@ -4,7 +4,7 @@
 
 <details>
 <summary>[CZML Primary Object](CZMLPrimaryObjects)</summary>
-[Header](Header)<br>
+[Header](https://github.com/Zudokakikuto/OreCZML/wiki/Header)<br>
 [Satellite](Satellite)<br>
 [Ground Station](CZMLGroundStation)<br>
 [Visibility Cone](VisibilityCone)<br>
