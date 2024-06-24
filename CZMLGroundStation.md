@@ -1,4 +1,4 @@
-This page describes the content of a CZML document. Please read [How to get started](https://gitlab.orekit.org/Zudo/oreczml/-/wikis/How-to-get-started) for an explanation of how a CZML document is put together.
+This page describes the content of a CZML document. Please read [Get Started](https://github.com/Zudokakikuto/OreCZML/wiki/Get-Started) for an explanation of how a CZML document is put together.
 
 **Implements** : [CZMLPrimaryObject](CZMLPrimaryObject)
 
