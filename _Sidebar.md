@@ -1,4 +1,4 @@
-[How to get Started](https://github.com/Zudokakikuto/OreCZML/wiki/How-to-get-started)
+[Get Started](https://github.com/Zudokakikuto/OreCZML/wiki/Get-Started)
 
 
 [CZMLPrimaryObject](https://github.com/Zudokakikuto/OreCZML/wiki/CZMLPrimaryObject)
