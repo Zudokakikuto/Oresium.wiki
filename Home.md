@@ -4,7 +4,7 @@
 
 # Introduction
 
-Welcome to the Wiki of OreCZML ! This library was designed to create an Java interface between [Orekit](https://github.com/CS-SI/Orekit) and [Cesium](https://github.com/CesiumGS/cesium) by generating CZML files with the help of the [CZML Writer](https://github.com/AnalyticalGraphicsInc/czml-writer). You will learn how to build objects and generate them with OreCZML.
+Welcome to the Wiki of OreCZML ! This library was designed to create an Java interface between [Orekit](https://gitlab.orekit.org/orekit/orekit) and [Cesium](https://github.com/CesiumGS/cesium) by generating CZML files with the help of the [CZML Writer](https://github.com/AnalyticalGraphicsInc/czml-writer). You will learn how to build objects and generate them with OreCZML.
 
 ![Logo Orekit](https://www.orekit.org/img/orekit-logo.png)
 
