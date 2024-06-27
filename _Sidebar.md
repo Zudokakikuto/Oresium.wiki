@@ -1,37 +1,20 @@
-[The Wiki](Home)
+[Get Started](https://github.com/Zudokakikuto/OreCZML/wiki/Get-Started)
 
-[Get Started](https://gitlab.orekit.org/Zudo/oreczml/-/wikis/Get-Started?redirected_from=How-to-get-started)
+[Tutorial](https://github.com/Zudokakikuto/OreCZML/wiki/Tutorial)
 
-[Tutorial](Tutorial)
-
-<details>
-<summary>[CZML Primary Object](CZMLPrimaryObjects)</summary>
-[Header](Header)<br>
-[Satellite](Satellite)<br>
-[Ground Station](CZMLGroundStation)<br>
-[Visibility Cone](VisibilityCone)<br>
-[Line Of Visibility](LineOfVisibility)<br>
-[Constellation](Constellation)
-</details>
-
-<details>
-<summary>[CZML Secondary Object](https://gitlab.orekit.org/Zudo/oreczml/-/wikis/CZMLSecondaryObject)</summary>
-[Clock](Clock)<br>
-[Billboard](Billboard)<br>
-[Cylinder](Cylinder)<br>
-[Label](Label)<br>
-</details>
-
-
-<details>
-<summary>[CZML Object](CZMLObject)</summary>
-[Polyline](Polyline)<br>
-[Position](Position)<br>
-[CZMLShow](CZMLShow)<br>
-[Positiontype](Positiontype)<br>
-[SatellitePosition](SatellitePosition)<br>
-[Path](Path)<br>
-</details>
-
-[View all pages](pages)
-
+[CZMLPrimaryObject](https://github.com/Zudokakikuto/OreCZML/wiki/CZMLPrimaryObject)
+* [Header](https://github.com/Zudokakikuto/OreCZML/wiki/Header)
+* [Satellite](https://github.com/Zudokakikuto/OreCZML/wiki/Satellite) 
+* [CZMLGroundStation](https://github.com/Zudokakikuto/OreCZML/wiki/CZMLGroundStation) 
+* [VisibilityCone](https://github.com/Zudokakikuto/OreCZML/wiki/VisibilityCone) 
+* [LineOfVisibility](https://github.com/Zudokakikuto/OreCZML/wiki/LineOfVisibility) 
+[CZMLSecondaryObject](https://github.com/Zudokakikuto/OreCZML/wiki/CZMLSecondaryObject)
+* [Clock](https://github.com/Zudokakikuto/OreCZML/wiki/Clock)
+* [Billboard](https://github.com/Zudokakikuto/OreCZML/wiki/Billboard)
+* [Cylinder](https://github.com/Zudokakikuto/OreCZML/wiki/Cylinder)
+* [Label](https://github.com/Zudokakikuto/OreCZML/wiki/Label)
+[CZMLObject](https://github.com/Zudokakikuto/OreCZML/wiki/CZMLObject)
+* [Polyline](https://github.com/Zudokakikuto/OreCZML/wiki/Polyline)
+* [Position](https://github.com/Zudokakikuto/OreCZML/wiki/Position)
+* [CZMLShow](https://github.com/Zudokakikuto/OreCZML/wiki/CZMLShow)
+* [PositionType](https://github.com/Zudokakikuto/OreCZML/wiki/PositionType)
