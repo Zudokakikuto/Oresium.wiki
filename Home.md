@@ -1,5 +1,5 @@
 
-![image](https://github.com/Zudokakikuto/OreCZML/assets/48180274/2efe76da-25b0-4a37-acb7-4db6c17fe83c)
+![image](https://github.com/Zudokakikuto/OreCZML/blob/d39d2573cf8b999ff592cc31f7b610ea7ccb059f/src/main/resources/OreCZML)
 
 
 # Introduction
