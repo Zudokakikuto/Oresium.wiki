@@ -2,7 +2,7 @@ This page describes the content of a CZML document. Please read [Get Started](Ge
 
 # Satellite
 
-**Implements** : [CzmlPrimaryObject](CZMLPrimaryObjects) **Extends** : [AbstractPrimaryObject](AbstractPrimaryObject)
+**Implements** : [CzmlPrimaryObject](https://github.com/Zudokakikuto/OreCZML/wiki/CZMLPrimaryObject) **Extends** : [AbstractPrimaryObject](AbstractPrimaryObject)
 
 **Example** :
 
