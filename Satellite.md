@@ -1,8 +1,8 @@
-This page describes the content of a CZML document. Please read [Get Started](https://gitlab.orekit.org/Zudo/oreczml/-/wikis/Get-Started) for an explanation of how a CZML document is put together.
+This page describes the content of a CZML document. Please read [Get Started](Get-Started) for an explanation of how a CZML document is put together.
 
 # Satellite
 
-**Implements** : [CZMLPrimaryObject](https://gitlab.orekit.org/Zudo/oreczml/-/wikis/CZMLPrimaryObjects)
+**Implements** : [CzmlPrimaryObject](CZMLPrimaryObjects) **Extends** : [AbstractPrimaryObject](AbstractPrimaryObject)
 
 **Example** :
 
@@ -125,9 +125,9 @@ These arguments can be used to build a satellite object :
 
 **timeList** - [List of Double](https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html) : This list contains all the double that separate the initial julian date to the current date.
 
-**absoluteDateList - [List of AbsoluteDate](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/time/AbsoluteDate.html) : This list contains all the Orekit absoluteDate objects that represents the different instants when the simulations takes place.
+\*\*absoluteDateList - [List of AbsoluteDate](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/time/AbsoluteDate.html) : This list contains all the Orekit absoluteDate objects that represents the different instants when the simulations takes place.
 
-**Orientation** - [Orientation](Orientation)** : The orientation object, defines the orientation in time of the satellite.
+**Orientation** - [Orientation](Orientation)\*\* : The orientation object, defines the orientation in time of the satellite.
 
 **cartesianArraylist** - [List of Cartesian](https://github.com/AnalyticalGraphicsInc/czml-writer/wiki/Cartesian3Value) : This list contains all the Cartesian objects that defines the position in time of the satellite in the ITRF.
 
@@ -143,7 +143,7 @@ These arguments can be used to build a satellite object :
 
 **attitudes** - [List of Attitude](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/attitudes/Attitude.html) : The list of all the Orekit Attitude objects. They represents the orientation in the local orbital frame of the satellite.
 
-**SatelliteReferenceSystem** - [SatelliteReferenceSystem] : The primary object defining the reference system of the satellite, it loads a 3D model for display.
+**SatelliteReferenceSystem** - \[SatelliteReferenceSystem\] : The primary object defining the reference system of the satellite, it loads a 3D model for display.
 
 **allSpaceCraftStates** - [List of SpacecraftState](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/propagation/SpacecraftState.html) : This list contains all the SpacecraftState computed during the propagation.
 
