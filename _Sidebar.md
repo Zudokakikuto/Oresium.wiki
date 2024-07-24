@@ -18,7 +18,6 @@
 * [Line Of Visibility](LineOfVisibility) 
 * [Satellite](Satellite) 
 * [Satellite Reference System](SatteliteReferenceSystem)
-* [Central Body Reference System](CentralBodyReferenceSystem)
 * [Visibility Cone](VisibilityCone) 
 
 [CZMLSecondaryObject](CZMLSecondaryObject)
