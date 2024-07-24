@@ -2,7 +2,9 @@ This page describes the content of a CZML document. Please read [Get Started](Ge
 
 # Satellite
 
-**Implements** : [CzmlPrimaryObject](https://github.com/Zudokakikuto/OreCZML/wiki/CZMLPrimaryObject) **Extends** : [AbstractPrimaryObject](AbstractPrimaryObject)
+**Implements** : [CzmlPrimaryObject](CZMLPrimaryObject)
+
+**Extends** : [AbstractPrimaryObject](AbstractPrimaryObject)
 
 **Example** :
 
@@ -121,11 +123,11 @@ These arguments can be used to build a satellite object :
 
 **period** - double : The period of the satellite in its orbit.
 
-**SatellitePosition** - [SatellitePosition](SatellitePosition) : An object specified for the satellite that contains for example the reference frame used or the position in time of the satellite in the given frame.
+**timePosition** - [TimePosition](TimePosition) : An object specified for the satellite that contains for example the reference frame used or the position in time of the satellite in the given frame.
 
 **timeList** - [List of Double](https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html) : This list contains all the double that separate the initial julian date to the current date.
 
-\*\*absoluteDateList - [List of AbsoluteDate](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/time/AbsoluteDate.html) : This list contains all the Orekit absoluteDate objects that represents the different instants when the simulations takes place.
+**absoluteDateList** - [List of AbsoluteDate](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/time/AbsoluteDate.html) : This list contains all the Orekit absoluteDate objects that represents the different instants when the simulations takes place.
 
 **Orientation** - [Orientation](Orientation)\*\* : The orientation object, defines the orientation in time of the satellite.
 
