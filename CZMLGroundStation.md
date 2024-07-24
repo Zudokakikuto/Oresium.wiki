@@ -63,9 +63,9 @@ These arguments can be used to build a CZML ground station object :
 
 **topocentricFrames** - [List of TopocentricFrame](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/frames/TopocentricFrame.html) : The list all of the topocentric frame when several ground stations are inputted.
 
-**billboard** - [Billboard]() : A 2D object that allows to display a given image to represents the ground station. _default_ : A 2D image representing a ground station will be used.
+**billboard** - [Billboard](Billboard) : A 2D object that allows to display a given image to represents the ground station. _default_ : A 2D image representing a ground station will be used.
 
-**position** - [Position]() : The position in a given frame of the ground station
+**position** - [Position](Position) : The position in a given frame of the ground station
 
 ## Other parameters
 
