@@ -10,8 +10,8 @@ This page describes the content of a CZML document. Please read [Get Started](Ge
 
 ```json
 {
-    "id":"ABSTRACT_POINT_ON_BODY/{lat: 0,135113849 deg, lon: -172,7804104416 deg, alt: 0},
-    "name":"Abstract point on the body at location(s) : [{lat: 0,135113849 deg, lon: -172,7804104416 deg, alt: 0},
+    "id":"ABSTRACT_POINT_ON_BODY/{lat: 0,135113849 deg, lon: -172,7804104416 deg, alt: 0}",
+    "name":"Abstract point on the body at location(s) : [{lat: 0,135113849 deg, lon: -172,7804104416 deg, alt: 0}",
    position":{
     "interval":"2024-03-15T00:00:00Z/2024-03-15T10:00:00Z",
     "epoch":"2024-03-15T00:00:00Z",
