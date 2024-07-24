@@ -107,7 +107,7 @@ This page describes the content of a CZML document. Please read [Get Started](Ge
 
 **description** - String : An optional description of the satellite, _default_ : "A satellite".
 
-**model** - [Model3D](Model3D) : An optional 3D model of the satellite, **default** : A 2D image representing a satellite will be used.
+**model** - [CzmlModel](CzmlModel) : An optional 3D model of the satellite, **default** : A 2D image representing a satellite will be used.
 
 ## Intrinsinc arguments
 
