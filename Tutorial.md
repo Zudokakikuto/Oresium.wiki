@@ -54,17 +54,41 @@ The constellation object creates several [Satellites](Satellite) at the same tim
 
 The attitude pointing object aims at drawing a line that represents the projection of the attitude of a satellite in the ground. This way the user that see where the satellite is pointing at the earth, and can even display the path of this pointing.
 
-### CovarianceDisplay
+### Covariance Display
 
 [Doc here](CovarianceDisplay)
 
 The covariance display object aims at displaying the covariance of an object in time. It will be centered on the object and will be propagated in time for the simulation.
 
-### FieldOfObservation
+### Field Of Observation
 
 [Doc here](FieldOfObservation)
 
 The field of observation aims at displaying what does exactly see a satellite that observe the earth. It uses the field of view object from Orekit for the display.
+
+### Ground Track
+
+[Doc here](GroundTrack)
+
+The ground track, aims at displaying the projection of an orbit to the surface of the body. This helps understanding how orbits evolve in time.
+
+### Satellite Reference System
+
+[Doc here](SatelliteReferenceSystem)
+
+The satellite reference system aims at display a reference system in the local orbital frame of a satellite.
+
+### Central Body Reference System
+
+[Doc here](CentralBodyReferenceSystem)
+
+The central body reference system displays a reference system fixed on the body used as a central one for the simulation.
+
+### Abstract Point On Body
+
+[Doc here](AbstractPointOnBody)
+
+The abstract point on body aims at creating a virtual object on earth in time, to use it as a reference to build other objects.
 
 ## Functions to use
 
