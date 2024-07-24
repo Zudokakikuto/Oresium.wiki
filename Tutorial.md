@@ -50,7 +50,7 @@ The constellation object creates several [Satellites](Satellite) at the same tim
 
 ### Attitude Pointing
 
-[Doc here](AtittudePointing)
+[Doc here](AttitudePointing)
 
 The attitude pointing object aims at drawing a line that represents the projection of the attitude of a satellite in the ground. This way the user that see where the satellite is pointing at the earth, and can even display the path of this pointing.
 
