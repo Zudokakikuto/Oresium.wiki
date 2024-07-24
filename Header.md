@@ -4,7 +4,9 @@ This page describes the content of a CZML document. Please read [Get started](ht
 
 The header is the first object of a CZML file, it describes for example what kind of time interval in global will be used to display, or even how time will be interpolated during the simulation.
 
-**Implements** : [CZMLPrimaryObject](https://gitlab.orekit.org/Zudo/oreczml/-/wikis/CZMLPrimaryObjects)
+**Implements** : [CZMLPrimaryObject](CzmlPrimaryObject)
+
+**Extends** : [AbstractPrimaryObject](AbstractPrimaryObject)
 
 **Example** :
 
@@ -48,3 +50,9 @@ Header header = new Header(name, clock);
 ```Java
 Header header = new Header(id, name, version, clock);
 ```
+
+# General values usable
+
+**MASTER_CLOCK** - [Clock](Clock) : The clock object used for the simulation
+
+**TIME_SCALE** - [TimeScale](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/time/TimeScale.html) : The time scale used for the simulation.
