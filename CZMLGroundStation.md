@@ -1,8 +1,11 @@
-This page describes the content of a CZML document. Please read [Get Started](https://github.com/Zudokakikuto/OreCZML/wiki/Get-Started) for an explanation of how a CZML document is put together.
+This page describes the content of a CZML document. Please read [Get Started](https://gitlab.orekit.org/Zudo/oreczml/-/wikis/Get-Started) for an explanation of how a CZML document is put together.
 
 **Implements** : [CZMLPrimaryObject](CZMLPrimaryObject)
 
+**Extends** : [AbstractPrimaryObject](AbstractPrimaryObject)
+
 **Example** :
+
 ```json
 {
     "id":"Toulouse Frame",
@@ -40,7 +43,7 @@ This page describes the content of a CZML document. Please read [Get Started](ht
   },
 ```
 
-# Properties 
+# Properties
 
 **id** - String : Identification of the CZML ground station
 
@@ -48,11 +51,7 @@ This page describes the content of a CZML document. Please read [Get Started](ht
 
 **availability** - [TimeInterval](https://cesium.com/learn/cesiumjs/ref-doc/TimeInterval.html) : Time interval where the CZML ground station is displayed.
 
-**description** - String : An optional description of the satellite, *default* : "Nameless ground station".
-
-**billboard** - [Billboard]() : A 2D object that allows to display a given image to represents the ground station. _default_ : A 2D image representing a ground station will be used.
-
-**position** - [Position]() : The position in a given frame of the ground station
+**description** - String : An optional description of the satellite, _default_ : "Nameless ground station".
 
 The label is written in 11pt Lucida Console, and displays only the name of the ground station.
 
@@ -60,31 +59,52 @@ The label is written in 11pt Lucida Console, and displays only the name of the g
 
 These arguments can be used to build a CZML ground station object :
 
-**groundStation** - [GroundStation](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/estimation/measurements/GroundStation.html) : An Orekit Ground station object
+**topocentricFrame** - [TopocentricFrame](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/frames/TopocentricFrame.html) : An Topocentric Frame object that represents the geodetic point on earth of the station and the associated frame.
 
-**topocentricFrame** - [TopocentricFrame](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/frames/TopocentricFrame.html) : An Orekit Topocentric Frame object
+**topocentricFrames** - [List of TopocentricFrame](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/frames/TopocentricFrame.html) : The list all of the topocentric frame when several ground stations are inputted.
+
+**billboard** - [Billboard]() : A 2D object that allows to display a given image to represents the ground station. _default_ : A 2D image representing a ground station will be used.
+
+**position** - [Position]() : The position in a given frame of the ground station
+
+## Other parameters
+
+**multipleName** - List of String : A list of all the names when several ground stations are inputted.
+
+**multipleId** - List of String : A list of all the id when several ground stations are inputted.
+
+**multipleAvailability** - [List of TimeInterval](https://cesium.com/learn/cesiumjs/ref-doc/TimeInterval.html) : A list of all the availalability when several ground stations are inputted.
+
+**positionOnEarth** - [Vector3d](https://www.hipparchus.org/apidocs/org/hipparchus/geometry/euclidean/threed/Vector3D.html) : The cartesian position of the point on the surface of the earth.
+
+**multiplePositionOnEarth** - [List of Vector3D](https://www.hipparchus.org/apidocs/org/hipparchus/geometry/euclidean/threed/Vector3D.html) : All the cartesian positio of the points on the surface of the earth when several ground stations are inputted.
+
+**groundStation** - [GroundStation](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/estimation/measurements/GroundStation.html) : The Orekit GroundStation object built from the czml ground station.
+
+**multipleGroundStations** - [List of GroundStation](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/estimation/measurements/GroundStation.html) : All the orekit GroundStation objects built when several ground stations are inputted.
+
+**positionObject** - [Position](Position) : The position of the object to be written in the czml file.
+
+**multiplePositionObject** - [List of Position](Position) : All the position of the objects to be written when several ground stations are inputted.
 
 # Build
 
 The CZML ground stration object can be build with :
 
-* A name, an id, an availability, a description, a position, a billboard :
+* A name, an id, an [availability](https://cesium.com/learn/cesiumjs/ref-doc/TimeInterval.html), a [position](Position), a [billboard](Billboard) :
+
 ```Java
 CZMLGroundStation groundStation = new CZMLGroundStation(name, id, availability, position, billboard);
 ```
 
-* An [Orekit groundStation](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/estimation/measurements/GroundStation.html), a [Header](Header) :
+* An [TopocentricFrame](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/frames/TopocentricFrame.html) :
+
 ```Java
-CZMLGroundStation groundStation = new CZMLGroundStation(groundStation, header);
+CZMLGroundStation groundStation = new CZMLGroundStation(topocentricFrame);
 ```
 
-* An [Orekit TopocentricFrame](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/frames/TopocentricFrame.html), a [Header](Header) : 
-```Java
-CZMLGroundStation groundStation = new CZMLGroundStation(topocentricFrame, header);
-```
+* A [List of TopocentricFrame](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/frames/TopocentricFrame.html) : (**This function can create several groundStation, with each topocentricFrame assigned to each station**)
 
-* A List<[TopocentricFrame](https://www.orekit.org/site-orekit-development/apidocs/org/orekit/frames/TopocentricFrame.html)>, a [Header](Header) : 
-(**This function can create several groundStation, with each topocentricFrame assigned to each station**)
 ```Java
-CZMLGroundStation groundStation = new CZMLGroundStation(topocentricFrameList, header);
+CZMLGroundStation groundStation = new CZMLGroundStation(topocentricFrameList);
 ```
