@@ -31,6 +31,7 @@
 
 [CZMLObject](CZMLObject)
 * [Czml Show](CZMLShow)
+* [Czml Model](CzmlModel)
 * [Path](Path)
 * [Polyline](Polyline)
 * [Position](Position)
