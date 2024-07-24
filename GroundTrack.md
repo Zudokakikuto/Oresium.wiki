@@ -4,7 +4,9 @@ This page describes the content of a CZML document. Please read [Get Started](Ge
 
 The GroundTrack object aims at displaying the projection of the orbit of an object on the surface of a body.
 
-**Implements** : [CzmlPrimaryObject](CZMLPrimaryObjects) **Extends** : [AbstractPrimaryObject](AbstractPrimaryObject)
+**Implements** : [CzmlPrimaryObject](CZMLPrimaryObjects) 
+
+**Extends** : [AbstractPrimaryObject](AbstractPrimaryObject)
 
 **Example** :
 
