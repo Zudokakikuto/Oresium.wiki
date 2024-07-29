@@ -16,7 +16,7 @@ In order to understand how a CZML file is organized, please check the [tutorial]
 
 ## Usage
 
-* How to build your CZML file
+### How to build your CZML file
 
 * With an OEM file 
 
