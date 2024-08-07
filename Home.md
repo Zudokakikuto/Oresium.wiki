@@ -1,3 +1,4 @@
+/!\ THIS WIKI IS NOT UP TO DATE, A NEW ONE IS CURRENTLY IN WRITING
 
 ![image](https://github.com/Zudokakikuto/OreCZML/blob/d39d2573cf8b999ff592cc31f7b610ea7ccb059f/src/main/resources/OreCZML)
 
