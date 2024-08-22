@@ -112,4 +112,4 @@ viewer.scene.globe.enableLighting = true;
 
 ## Use Cesium locally
 
-The cesium sandcastle is good to display small czml files, but when file are quite bigger, it is advised to load cesium locally in order to compute bigger simulations. To do so a [repository]() has been created to work with OreCZML. You will find there all instructions to launch cesium locally.
+The cesium sandcastle is good to display small czml files, but when file are quite bigger, it is advised to load cesium locally in order to compute bigger simulations. To do so a [repository](https://github.com/Zudokakikuto/OreCzmlJSInterface) has been created to work with OreCZML. You will find there all instructions to launch cesium locally.
